@@ -1,7 +1,7 @@
 import { ref, computed, onMounted, onUnmounted } from "vue";
 import { globalStore } from "@microfrontend-ecommerce/shared";
 import type { Product, GlobalState } from "@microfrontend-ecommerce/shared";
-
+import { showNotification } from "@microfrontend-ecommerce/shared";
 /**
  * Vue composable for RxJS Global Store
  */
@@ -63,18 +63,22 @@ export const useCart = () => {
 
     // Then add to cart
     globalStore.addToCart(product, quantity);
+    showNotification("Product added to cart!", "success");
   };
 
   const removeFromCart = (productId: number) => {
     globalStore.removeFromCart(productId);
+    showNotification("Product removed from cart!", "info");
   };
 
   const updateQuantity = (productId: number, quantity: number) => {
     globalStore.updateCartQuantity(productId, quantity);
+    showNotification("Cart quantity updated!", "info");
   };
 
   const clearCart = () => {
     globalStore.clearCart();
+    showNotification("Cart cleared!", "info");
   };
 
   // Get cart item for specific product

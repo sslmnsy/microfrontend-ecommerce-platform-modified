@@ -9,6 +9,8 @@ import RemoteProductsApp from './components/RemoteProductsApp';
 import RemoteCartApp from './components/RemoteCartApp';
 import RemoteAuthApp from './components/RemoteAuthApp';
 import ErrorBoundary from './components/ErrorBoundary';
+import ToastNotification from './ToastNotification';
+
 // Debug components removed for clean UI
 // import SimpleAddToCartTest from './components/SimpleAddToCartTest';
 // RxJS Test Panel removed as requested
@@ -77,11 +79,12 @@ function App() {
                 <p className="text-sm mt-2">
                   React + Vue.js + Webpack Module Federation
                 </p>
-              </div>
+              </div>m
             </div>
           </footer>
         </div>
         
+        <ToastNotification />
         {/* Debug Tools removed */}
       </Router>
     </AppProvider>

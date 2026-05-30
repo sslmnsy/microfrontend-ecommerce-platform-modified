@@ -9,3 +9,6 @@ export * from './utils';
 
 // Export RxJS Global Store
 export * from './store/GlobalStore';
+
+// Export RxJS Notification Store
+export { notification$, showNotification } from './notificationStore';

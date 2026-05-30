@@ -7,6 +7,7 @@ module.exports = {
   mode: 'development',
   entry: './src/main.ts',
   devServer: {
+    historyApiFallback: true,
     port: 3001,
     headers: {
       'Access-Control-Allow-Origin': '*',
